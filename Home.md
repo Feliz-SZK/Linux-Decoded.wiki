@@ -1,4 +1,4 @@
-# Welcome to the Linux-Decoded wiki!
+# Welcome to Linux-Decoded wiki!
 
 It started when I tried installing Kali for the first time, I still remember messing around with Bios and boot-loaders to get it working....
 
